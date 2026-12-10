@@ -148,6 +148,38 @@
     /* hero */
 
     /* Categorie */
+    .categorie{
+        margin-top: 60px;
+    }
+    .para_categorie{
+        max-width: 60ch;
+    }
+    .card_categorie{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 15px;
+    }
+    .card_categorie div{
+        display: flex;
+        flex-direction: column;
+        border-radius: 15px;
+        background-color: #fff;
+        padding: 10px;
+        gap: 5px;
+    }
+    .card_categorie div img{
+        width: 100%;
+        height: 130px;
+        border-radius: 15px;
+        object-fit: cover;
+    }
+    .card_categorie div span{
+        padding: 3px 6px;
+        background-color: rgb(245, 238, 238);
+        width: fit-content;
+        border-radius: 7px;
+        font-size: 13px;
+    }
     /* Categorie */
 
     /* Produits */
@@ -222,7 +254,39 @@
     <!-- Hero (Mayacine) -->
 
     <!-- Categorie (Maguette) -->
-    <section></section>
+    <section class="categorie">
+        <h1>Catégories</h1>
+        <p class="para_categorie">Choisissez rapidement ce dont vous avez besoin. Produits pensés pour le confort et l'éfficacité</p>
+        <div class="card_categorie">
+            <div>
+                <img src="image/card1_micro_categorie.jpg" alt="image micro-ondes">
+                <span>Cuisine</span>
+                <strong>Micro-ondes & Mixeurs</strong>
+                <p>Pour cuisiner vite et bien</p>
+            </div>
+
+            <div>
+                <img src="image/card2_refrigerateur_categorie.jpg" alt="image refrigerateur">
+                <span>Froid</span>
+                <strong>Réfrigérateurs</strong>
+                <p>Economie d'énergie</p>
+            </div>
+
+            <div>
+                <img src="image/card3_lave_linge_categorie.webp" alt="image lave-linge">
+                <span>Entretient</span>
+                <strong>Lave-linge</strong>
+                <p>Silencieur & robustes</p>
+            </div>
+
+            <div>
+                <img src="image/card4_aspirateur_categorie.webp" alt="image Aspirateur">
+                <span>Maison</span>
+                <strong>Aspirateurs</strong>
+                <p>Nettoyage facile</p>
+            </div>
+        </div>
+    </section>
     <!-- Categorie (Maguette) -->
 
     <!-- Produits (Mayacine) -->
