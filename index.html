@@ -279,6 +279,54 @@
     /* Propos */
 
     /* Contact */
+    .contact{
+        margin-top: 60px;
+    }
+    .content_form{
+         display: grid;
+         grid-template-columns:1fr 1fr;
+         gap: 15px;
+    }
+    .contact_text button{
+        padding: 10px 13px;
+        border-radius: 10px;
+        background-color: black;
+        color: white;
+    }
+    .contact_text, .form{
+        background-color: white;
+        border-radius: 10px;
+        padding: 18px;
+    }
+    .form{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+    .content_input{
+        display:flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .content_input input{
+        padding: 10px 6px;
+        border-radius: 10px;
+        border: 1px solid;
+        width: 100%;
+    }
+    .content_input textarea{
+        height: 90px;
+        width: 100%;
+        padding:5px;
+    }
+    .content_input button{
+        padding: 10px;
+        border-radius: 10px;
+        background-color: black;
+        color: white;
+        border: none;
+    }
     /* Contact */
 </style>
 
@@ -498,7 +546,30 @@
     <!-- Propos (Maguette) -->
 
     <!-- Contact (Mayacine) -->
-    <section></section>
+    <section class="contact">
+        <h1>Contact</h1>
+        <p>Demandez un devis, une disponiblité ou des infos de livraison</p>
+        <div class="content_form">
+            <div class="contact_text">
+                <strong>Nos Informations</strong>
+                <p>📍Dakar,Sénégal</p>
+                <p>+221 77 000 00 00</p>
+                <P>📧Contact@electroshop.sn</P>
+                <p>Horaires Lun Sam, 8h-19h.Réponse rapide via WhatsApp</p>
+                <button>voir les produits </button>
+            </div>
+            <div class="form">
+                <strong>Envoyer un message</strong>
+                <form action="" class="content_input">
+                    <input type="text" placeholder="Votre nom">
+                    <input type="text" placeholder="Téléphone">
+                    <input type="text" placeholder="Email">
+                    <textarea name="" id="" placeholder="Votre message"></textarea>
+                    <button>Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
     <!-- Contact (Mayacine) -->
 </body>
 
