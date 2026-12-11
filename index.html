@@ -254,6 +254,28 @@
     /* Produits */
 
     /* Propos */
+    .propos{
+        margin-top: 60px;
+    }
+    .card_propos{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 15px;
+    }
+    .cardp{
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 15px;
+    }
+    .cardp div{
+        width: 40px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: rgb(164, 163, 163);
+    }
     /* Propos */
 
     /* Contact */
@@ -449,7 +471,30 @@
     <!-- Produits (Mayacine) -->
 
     <!-- Propos (Maguette) -->
-    <section></section>
+    <section class="propos">
+        <h1>Pourquoi acheter chez nous ?</h1>
+        <p>Des avantages simples, qualité, service et sécurité</p>
+        <div class="card_propos">
+            <!-- Premier card -->
+            <div class="cardp">
+                <div></div>
+                <strong>Livraison rapide</strong>
+                <p>Reception sous 24/48h selon votre zone, avec suivi et confirmation.</p>
+            </div>
+            <!-- Deuxieme card -->
+            <div class="cardp">
+                <div></div>
+                <strong>Garantie & SAV</strong>
+                <p>Garantie sur les produits et assistance pour l'installation et l'utilisation.</p>
+            </div>
+            <!-- Troisieme card -->
+            <div class="cardp">
+                <div></div>
+                <strong>Paiement sécurité</strong>
+                <p>Option de paiement flexibles et confirmation de commande instantanée.</p>
+            </div>
+        </div>
+    </section>
     <!-- Propos (Maguette) -->
 
     <!-- Contact (Mayacine) -->
