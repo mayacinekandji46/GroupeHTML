@@ -66,44 +66,52 @@
     /* header */
 
     /* hero */
-    .hero{
+    .hero {
         margin-top: 80px;
         display: grid;
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
         gap: 18px;
     }
-    .contain_hero_text{
+
+    .contain_hero_text {
         display: flex;
         flex-direction: column;
         justify-content: center;
         gap: 5px;
     }
+
     .contain_btn {
         display: flex;
         gap: 15px;
     }
-    .contain_btn button{
-        padding:8px 10px;
+
+    .contain_btn button {
+        padding: 8px 10px;
         border-radius: 10px;
     }
-    .contain_btn button:nth-child(1){
+
+    .contain_btn button:nth-child(1) {
         background-color: #000;
         color: #fff;
         border: none;
         box-shadow: 0 0 5px rgb(163, 162, 162);
     }
-    .contain_btn button:nth-child(2){
+
+    .contain_btn button:nth-child(2) {
         background-color: #fff;
         border: none;
         box-shadow: 0 0 5px rgb(163, 162, 162);
     }
-    .contain_hero_text p{
+
+    .contain_hero_text p {
         max-width: 50ch;
     }
-    .contain_hero_text h1{
+
+    .contain_hero_text h1 {
         font-size: 2.5rem;
     }
-    .contain_photo{
+
+    .contain_photo {
         display: flex;
         flex-direction: column;
         gap: 5px;
@@ -111,13 +119,15 @@
         border-radius: 15px;
         padding: 20px;
     }
-    .contain_photo img{
+
+    .contain_photo img {
         width: 100%;
         height: 170px;
         border-radius: 15px;
         object-fit: cover;
     }
-    .badge{
+
+    .badge {
         padding: 4px;
         background-color: #000;
         color: #fff;
@@ -125,15 +135,18 @@
         width: fit-content;
         font-size: 14px;
     }
-    .titre_photo{
+
+    .titre_photo {
         font-size: 1.3rem;
     }
-    .contain_small_card{
+
+    .contain_small_card {
         display: grid;
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
         gap: 15px;
     }
-    .contain_small_card div{
+
+    .contain_small_card div {
         height: 60px;
         display: flex;
         flex-direction: column;
@@ -142,24 +155,29 @@
         background-color: rgb(245, 238, 238);
         padding: 5px 10px;
     }
-    section{
+
+    section {
         margin: 0 70px;
     }
+
     /* hero */
 
     /* Categorie */
-    .categorie{
+    .categorie {
         margin-top: 60px;
     }
-    .para_categorie{
+
+    .para_categorie {
         max-width: 60ch;
     }
-    .card_categorie{
+
+    .card_categorie {
         display: grid;
-        grid-template-columns: repeat(4,1fr);
+        grid-template-columns: repeat(4, 1fr);
         gap: 15px;
     }
-    .card_categorie div{
+
+    .card_categorie div {
         display: flex;
         flex-direction: column;
         border-radius: 15px;
@@ -167,22 +185,72 @@
         padding: 10px;
         gap: 5px;
     }
-    .card_categorie div img{
+
+    .card_categorie div img {
         width: 100%;
         height: 130px;
         border-radius: 15px;
         object-fit: cover;
     }
-    .card_categorie div span{
+
+    .card_categorie div span {
         padding: 3px 6px;
         background-color: rgb(245, 238, 238);
         width: fit-content;
         border-radius: 7px;
         font-size: 13px;
     }
+
     /* Categorie */
 
     /* Produits */
+    .produit{
+        margin-top: 60px;
+    }
+    .text_produit p{
+        max-width: 60ch;
+    }
+    .card_produit{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 15px;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+        background-color: #fff;
+        position: relative;
+        padding: 14px;
+        border-radius: 15px;
+        gap: 4px;
+    }
+    .card img{
+        width: 100%;
+        height: 160px;
+        border-radius: 18px;
+        object-fit: cover;
+    }
+    .card span{
+        background-color: rgb(245, 238, 238);
+        padding: 4px 7px;
+        width: fit-content;
+        border-radius: 15px;
+        position: absolute;
+        left: 24px;
+        top: 25px;
+    }
+    .card_btn{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .card_btn button{
+        padding: 8px 7px;
+        border-radius: 10px;
+        border: none;
+        background-color: #000;
+        color: #fff;
+    }
     /* Produits */
 
     /* Propos */
@@ -256,7 +324,8 @@
     <!-- Categorie (Maguette) -->
     <section class="categorie">
         <h1>Catégories</h1>
-        <p class="para_categorie">Choisissez rapidement ce dont vous avez besoin. Produits pensés pour le confort et l'éfficacité</p>
+        <p class="para_categorie">Choisissez rapidement ce dont vous avez besoin. Produits pensés pour le confort et
+            l'éfficacité</p>
         <div class="card_categorie">
             <div>
                 <img src="image/card1_micro_categorie.jpg" alt="image micro-ondes">
@@ -290,7 +359,93 @@
     <!-- Categorie (Maguette) -->
 
     <!-- Produits (Mayacine) -->
-    <section></section>
+    <section class="produit">
+        <div class="text_produit">
+            <h1>Produits populaires</h1>
+            <p>Une sélection "best-sellers" avec images. 
+                Tu peux modifier les prix et titre comme tu veux</p>
+        </div>
+        <div class="card_produit">
+            <!--  premier card-->
+            <div class="card">
+                <span>Rest seller</span>
+                <img src="image/card1_refrigerateur_produit.webp" alt="image refrigerateur">
+                <div class="card_text">
+                    <strong>Refrigerateur 2 portes - 260L</strong>
+                    <p>Grande capacité refroidissement homogéne, idéal pour familles et boutiques</p>
+                </div>
+                <div class="card_btn">
+                    <strong>249 000 FCFA</strong>
+                    <button>Ajouter</button>
+                </div>
+            </div>
+            <!-- deuxieme card -->
+            <div class="card">
+                <span>Economie</span>
+                <img src="image/card2_machine_laver_produit.webp" alt="image Machine-laver">
+                <div class="card_text">
+                    <strong>Machine à laver - 8kg</strong>
+                    <p>Programme rapide essorage puissant, consommation optimisée au quotidien</p>
+                </div>
+                <div class="card_btn">
+                    <strong>199 000 FCFA</strong>
+                    <button>Ajouter</button>
+                </div>
+            </div>
+            <!-- troisieme card -->
+            <div class="card">
+                <span>Promo</span>
+                <img src="image/card3_micro_onde_produit.webp" alt="image refrigerateur">
+                <div class="card_text">
+                    <strong>Micro-ondes - 25L</strong>
+                    <p>Chauffe uniforme, minuterie le précise, design compact pour toutes cuisines</p>
+                </div>
+                <div class="card_btn">
+                    <strong>49 000 FCFA</strong>
+                    <button>Ajouter</button>
+                </div>
+            </div>
+            <!-- quatrieme card -->
+            <div class="card">
+                <span>Nouveau</span>
+                <img src="image/card4_blender_produit.jpg" alt="image refrigerateur">
+                <div class="card_text">
+                    <strong>Blender - 600W</strong>
+                    <p>Idéal pour jus, smoothies, sauce. Lames inux, bol resistant</p>
+                </div>
+                <div class="card_btn">
+                    <strong>19 500 FCFA</strong>
+                    <button>Ajouter</button>
+                </div>
+            </div>
+            <!-- cinquieme card-->
+            <div class="card">
+                <span>Top note</span>
+                <img src="image/card5_aspirateur_produit.webp" alt="image refrigerateur">
+                <div class="card_text">
+                    <strong>Aspirateur compact</strong>
+                    <p>Puissance, léger, pratique pour tapis, sols et recoins difficile</p>
+                </div>
+                <div class="card_btn">
+                    <strong>39 000 FCFA</strong>
+                    <button>Ajouter</button>
+                </div>
+            </div>
+            <!-- Sixieme card -->
+            <div class="card">
+                <span>Offre</span>
+                <img src="image/card6_bouilloire_produit.jpg" alt="image refrigerateur">
+                <div class="card_text">
+                    <strong>Bouilloire</strong>
+                    <p>Chauffe rapide, arret automatique, parfait pour thé café et cuisine</p>
+                </div>
+                <div class="card_btn">
+                    <strong>12 900 FCFA</strong>
+                    <button>Ajouter</button>
+                </div>
+            </div>
+        </div>
+    </section>
     <!-- Produits (Mayacine) -->
 
     <!-- Propos (Maguette) -->
